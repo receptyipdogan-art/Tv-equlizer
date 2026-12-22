@@ -1,0 +1,2 @@
+# Tv-equlizer
+Uygulama kendim
